@@ -1,4 +1,5 @@
 {
   "theme": "obsidian",
-  "accentColor": "#858585"
+  "accentColor": "#858585",
+  "textFontFamily": "Noto Mono"
 }
