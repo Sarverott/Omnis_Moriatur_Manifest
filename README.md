@@ -1,9 +1,7 @@
-# Omnis_Moriatur_Manifest
-
 # Omnis moriatur, et axioma vitae
 
-- Sett Sarverott A. A. B.
-UNIXUSAT=1744197333431
+> - Sett Sarverott A. A. B. 
+> - UNIXUSAT=1744197333431
 
 ---
 
