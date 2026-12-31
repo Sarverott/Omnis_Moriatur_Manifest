@@ -1,5 +1,5 @@
 [submodule "THE_OATH"]
-	path = THE_OATH
+	path = resources/THE_OATH
 	url = https://github.com/Sarverott/Declaration_of_the_People_from_Blackport.git
 	branch = master
 [submodule "SKRIPTONUS_PRIME"]
