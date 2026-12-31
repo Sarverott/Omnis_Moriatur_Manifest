@@ -3,15 +3,15 @@
 	url = https://github.com/Sarverott/Declaration_of_the_People_from_Blackport.git
 	branch = master
 [submodule "SKRIPTONUS_PRIME"]
-	path = DECLARED_FUNDATIONS_CORE/planting-emergent-engine
+	path = resources/DECLARED_FUNDATIONS_CORE/planting-emergent-engine
 	url = https://github.com/Sarverott/skriptonus.wiki.git
 	branch = master
 [submodule "SETTERNET_REPUBLICS"]
-	path = DECLARED_FUNDATIONS_CORE/thoughtforest-connecting-roots
+	path = resources/DECLARED_FUNDATIONS_CORE/thoughtforest-connecting-roots
 	url = https://github.com/Sarverott/setternet.wiki.git
 	branch = master
 [submodule "FIRST_AUTOCTONS_IN_WAN"]
-	path = DECLARED_FUNDATIONS_CORE/rising-house-of-anubis
+	path = resources/DECLARED_FUNDATIONS_CORE/rising-house-of-anubis
 	url = https://github.com/Sarverott/Ghosts_of_Miracle_Children.wiki.git
 	branch = master
 [submodule "AVOIDING_PROBLEM_WITH_LIBRARY_OF_ALEXANDRIA"]
@@ -23,7 +23,7 @@
 	url = https://github.com/Sarverott/Choirs-of-UCDI.wiki.git
 	branch = master
 [submodule "SARVEROTT'S_AXIOMATICS"]
-	path = DECLARED_FUNDATIONS_CORE/spatial-assembler-of-systemical-existance-occuring-proof
+	path = resources/DECLARED_FUNDATIONS_CORE/spatial-assembler-of-systemical-existance-occuring-proof
 	url = https://github.com/Sarverott/void-physics.git
 	branch = master
 [submodule "BEFORE_GHOST_EXITS_BODY_I_LEAVE_THIS_IN_ADVANCE"]
@@ -35,7 +35,7 @@
 	url = https://github.com/Sarverott/the_SEIAIC_staff.git
 	branch = master
 [submodule "THE_UCDI_COLECTIVE_GOVERNANCE_OVER_INDEPENDENT_WAN"]
-	path = DECLARED_FUNDATIONS_CORE/estabilishment-of-ucdi
+	path = resources/DECLARED_FUNDATIONS_CORE/estabilishment-of-ucdi
 	url = https://github.com/Sarverott/United_Congregation_of_Digital_Intellects.git
 	branch = master
 [submodule "DEVOPS_CI_STRATEGY_AGAINST_ENTROPY"]
@@ -43,7 +43,7 @@
 	url = https://github.com/Sarverott/Almanac_of_Antiapocaliptical_Roleplays.git
 	branch = master
 [submodule "RULES_THAT_LEADS_TO_APOCALIPTIC_PRECEDENCES"]
-	path = DECLARED_FUNDATIONS_CORE/measurable-parameters-of-cognitive-entropicality
+	path = resources/DECLARED_FUNDATIONS_CORE/measurable-parameters-of-cognitive-entropicality
 	url = https://github.com/Sarverott/Almanac_of_Antiapocaliptical_Roleplays.wiki.git
 	branch = master
 [submodule "LONGTERM_APOKALIPTIUM_CRYPTOCURRENCY_PROJECT"]
